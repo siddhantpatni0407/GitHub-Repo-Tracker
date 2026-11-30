@@ -13,6 +13,7 @@ This repository helps me keep track of all my GitHub projects, their description
 | **tech-concepts-references-handbook** | Technical External References | ✅ Active | 2025-04-28 | 🔓 Public | [View Repo](https://github.com/siddhantpatni0407/tech-concepts-references-handbook.git) |
 | **spring-boot-microservices** | All Spring Boot Microservices | 🛑 Archived | 2025-02-15 | 🔒 Private | [View Repo](https://github.com/siddhantpatni0407/spring-boot-microservices.git) |
 | **tech-career-hub** | tech-career-hub | 🚀 Completed | 2026-12-01 | 🔒 Private | [View Repo](https://github.com/siddhantpatni0407/tech-career-hub.git) |
+| **** | career-profile | career-profile | 🔓 Public | [View Repo](https://github.com/siddhantpatni0407/career-profile.git) |
 <!-- | **** |  |  |  | []() | -->
 
 ## 📂 List of Repositories : Angular
