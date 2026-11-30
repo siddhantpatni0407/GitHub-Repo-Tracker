@@ -1,7 +1,7 @@
 # 🚀 GitHub-Repo-Tracker
 This repository helps me keep track of all my GitHub projects, their descriptions, and statuses.
 
-## **📝 Last Updated :** **2026-10-24**
+## **📝 Last Updated :** **2026-12-01**
 
 ## 📂 List of Common Repositories
 | Repository Name | Description | Status | Last Updated | Visibility | Link |
@@ -12,6 +12,7 @@ This repository helps me keep track of all my GitHub projects, their description
 | **tech-concepts-handbook** | Technical Concepts and Interview Questions | ✅ Active | 2025-05-15 | 🔓 Public | [View Repo](https://github.com/siddhantpatni0407/tech-concepts-handbook.git) |
 | **tech-concepts-references-handbook** | Technical External References | ✅ Active | 2025-04-28 | 🔓 Public | [View Repo](https://github.com/siddhantpatni0407/tech-concepts-references-handbook.git) |
 | **spring-boot-microservices** | All Spring Boot Microservices | 🛑 Archived | 2025-02-15 | 🔒 Private | [View Repo](https://github.com/siddhantpatni0407/spring-boot-microservices.git) |
+| **tech-career-hub** | tech-career-hub | 🚀 Completed | 2026-12-01 | 🔒 Private | [View Repo](https://github.com/siddhantpatni0407/tech-career-hub.git) |
 <!-- | **** |  |  |  | []() | -->
 
 ## 📂 List of Repositories : Angular
