@@ -1,7 +1,7 @@
 # 🚀 GitHub-Repo-Tracker
 This repository helps me keep track of all my GitHub projects, their descriptions, and statuses.
 
-## **📝 Last Updated :** **2026-12-01**
+## **📝 Last Updated :** **2026-12-20**
 
 ## 📂 List of Common Repositories
 | Repository Name | Description | Status | Last Updated | Visibility | Link |
@@ -89,6 +89,7 @@ This repository helps me keep track of all my GitHub projects, their description
 | **spring-boot-redis-db-integration-service** |Redis Database Integration | 🚀 Completed | 2025-08-27 | 🔓 Public | [View Repo](https://github.com/siddhantpatni0407/spring-boot-redis-db-integration-service) |
 | **spring-boot-mongo-db-service** |Spring Boot Mongo Database Integration | 🚀 Completed | 2025-08-31 | 🔓 Public | [View Repo](https://github.com/siddhantpatni0407/spring-boot-mongo-db-service) |
 | **sb-boot-ui-demo-service** | Boot UI Demo Service | 🚀 Completed | 2026-10-24 | 🔒 Private | [View Repo](https://github.com/siddhantpatni0407/sb-boot-ui-demo-service) |
+| **spring-boot-aws-kinesis-mongo-service** | Spring Boot AWS Kinesis MongoDB Service | 🚀 Completed | 2026-12-20 | 🔒 Private | [View Repo](https://github.com/siddhantpatni0407/spring-boot-aws-kinesis-mongo-service) |
 <!--| **** |  | ⏳ Planned | 2025-02-16 | 🔒 Private | []() |-->
 
 
